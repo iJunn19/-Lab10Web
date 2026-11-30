@@ -4,8 +4,8 @@
 
 | Keterangan | Data |
 |---|---|
-| **Nama** | M. Fahmi Abdul Basith |
-| **NIM** | 312510260 |
+| **Nama** | Afriza Zaenul Haqi |
+| **NIM** | 312510392 |
 | **Mata Kuliah** | Pemrograman Web |
 | **Praktikum** | 10 – PHP OOP dan Framework Modular |
 
